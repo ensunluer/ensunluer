@@ -1,19 +1,37 @@
-I’m a Full-Stack .NET & E-Commerce Engineer with 5+ years of experience building digital products, customer-facing platforms, mobile applications, and e-commerce experiences.
+# Enes Ünlüer
 
-My core stack includes C#, .NET/.NET Core, React, Next.js, React Native, TypeScript, Node.js/NestJS, REST APIs, PostgreSQL/SQL, and Elasticsearch. I enjoy working on products where engineering decisions directly affect customer experience, performance, conversion, and maintainability.
+**Product Engineering · Digital Commerce · Growth**
 
-At Getmobil, I worked on a production e-commerce platform with full-stack scope, covering product discovery, category and listing pages, product detail, checkout, landing pages, and campaign journeys. I also worked with backend services, API contracts, authentication, payments, integrations, SEO, analytics, and performance-critical flows.
+I build digital products and commerce systems at the intersection of software engineering, customer experience, and business growth.
 
-My engineering approach is built around DDD, SOLID, clean architecture, authentication and authorization, distributed systems, caching, containerization, and CI/CD. I have worked with Redis, Kafka, RabbitMQ, Docker, Kubernetes, AWS, Cloudflare, and different API and integration patterns.
+My background combines 5+ years of software engineering experience with hands-on e-commerce and digital advertising experience dating back to 2018. I am interested in the entire product journey — from discovery and customer acquisition to conversion, retention, and the systems that make sustainable growth possible.
 
-I also have hands-on experience building mobile products with React Native, which gives me a broader view of shared product flows, API design, performance, and end-to-end delivery across web and mobile.
+## What I'm working on
 
-My e-commerce background started in 2018 when I co-founded Chromepower, a digital advertising and online sales business. Since then, I have worked across customer experience, e-commerce operations, product development, and software engineering.
+- **[Acoreva](https://acoreva.com/)** — Building a design-led commerce platform focused on independent designers, distinctive products, and premium customer experiences.
+- **AI & product intelligence** — Exploring AI-powered advertising experimentation, synthetic customer research, and data-driven product validation.
 
-This background helps me connect technical decisions with commercial outcomes. I work with analytics, conversion tracking, SEO, paid acquisition, product/catalog and marketplace operations, campaigns, pricing, and customer journeys, with an understanding of metrics such as conversion rate, ROAS, AOV, CAC, LTV, retention, and profitability.
+## Areas of focus
 
-I have also built AI-enabled product features using LLM APIs and worked with customer data in KVKK/GDPR-aware environments. I regularly use ChatGPT, Claude, and GitHub Copilot as part of my development workflow and am comfortable with English technical documentation.
+- **Product engineering:** End-to-end product development, web and mobile applications, APIs, and scalable commerce infrastructure.
+- **Commerce & growth:** Product discovery, checkout, payments, SEO, analytics, conversion tracking, and acquisition.
+- **Architecture & automation:** Distributed systems, event-driven architecture, integrations, CI/CD, and AI-enabled workflows.
+- **Product intelligence:** Experimentation, customer journeys, product-market fit, and commercial performance.
 
-I’m particularly interested in Full-Stack Engineering, E-Commerce Technology, React Native products, payment platforms, marketplace development, and data-driven product growth.
+Previously, I worked on production e-commerce experiences at Getmobil, including product discovery, checkout, campaign journeys, backend integrations, SEO, and performance-critical applications.
 
-**[Linkedin](https://www.linkedin.com/in/enes-%C3%BCnl%C3%BCer-2a7a0612b)**
+## Technology
+
+| Area | Tools & technologies |
+| --- | --- |
+| Frontend & Mobile | TypeScript, React, Next.js, React Native |
+| Backend | C#, .NET, Node.js, NestJS, REST APIs |
+| Data & Messaging | PostgreSQL, MySQL, Redis, Elasticsearch, Kafka, RabbitMQ |
+| Infrastructure | Docker, Kubernetes, AWS, Cloudflare, GitHub Actions |
+| Analytics & AI | GA4, conversion tracking, LLM APIs, AI agents |
+
+I enjoy working with founders, designers, brands, and engineering teams who care about building useful products and sustainable businesses.
+
+## Connect
+
+[Website](https://enesunluer.com/) · [LinkedIn](https://www.linkedin.com/in/enes-%C3%BCnl%C3%BCer/) · [X](https://x.com/ensunluer)
