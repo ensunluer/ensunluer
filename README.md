@@ -1,10 +1,8 @@
 # Enes Ünlüer
 
-**Product Engineering · Digital Commerce · Growth**
-
 I build digital products and commerce systems at the intersection of software engineering, customer experience, and business growth.
 
-My background combines 5+ years of software engineering experience with hands-on e-commerce and digital advertising experience dating back to 2018. I am interested in the entire product journey — from discovery and customer acquisition to conversion, retention, and the systems that make sustainable growth possible.
+My background combines 5+ years of software engineering experience with hands-on e-commerce and digital advertising experience dating back to 2018. I am interested in the entire product journey - from discovery and customer acquisition to conversion, retention, and the systems that make sustainable growth possible.
 
 ## What I'm working on
 
